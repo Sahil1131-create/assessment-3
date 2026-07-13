@@ -1,0 +1,482 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#7fd7ca;
+    color:#201f1f;
+}
+
+.dashboard{
+    display:flex;
+    flex-direction: column;
+    min-height:100vh;
+}
+
+.sidebar{
+     width:100%;
+    height:90px;
+    background:#4dc2b6;
+    display:flex;
+    align-items:center;
+    padding:0 20px;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+    width: 420px;
+    flex-shrink: 0;
+}
+
+.logo h2{
+    color:#1911b5;
+    font-size:30px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.sidebar ul{
+    list-style:none;
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+    align-items: center;
+}
+
+.sidebar ul li{
+    padding:10px 8px;
+    border-radius:15px;
+    margin: 0;
+    font-size: 15px;
+    cursor:pointer;
+    transition:.3s;
+    white-space: nowrap;
+    font-weight:500;
+}
+
+.sidebar ul li:hover{
+    background:#eef2ff;
+    color:#20199d;
+}
+
+.sidebar ul li.active{
+    background:#4f46e5;
+    color:#fff;
+}
+
+.content{
+    padding:30px;
+}
+
+.tool{
+    display:none;
+    background:#c5f1ec;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+     min-height: 75vh;
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.active-tool{
+    display:flex;
+}
+
+.tool h1{
+    margin-bottom:25px;
+    font-size:45px;
+    color:#333;
+}
+
+.tool p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.tool input{
+    width:320px;
+    max-width:400px;
+    display:block;
+    margin-bottom:20px;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+.tool input:focus{
+    border-color:#4f46e5;
+    box-shadow:0 0 8px rgba(79,70,229,.2);
+}
+
+.tool button{
+    width: 320px;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#4f46e5;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.tool button:hover{
+    background:#4338ca;
+    transform:translateY(-2px);
+}
+
+.tool button:active{
+    transform:scale(.96);
+}
+
+.tool h2{
+    margin-top:25px;
+    color:#4f46e5;
+    font-size: 28px;
+}
+
+.home-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:25px;
+}
+
+.home-card{
+    background:#fff;
+    border:1px solid #eee;
+    border-radius:15px;
+    padding:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.home-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.home-card span{
+    font-size:40px;
+}
+
+.home-card h3{
+    margin:12px 0;
+    color:#333;
+}
+
+.home-card p{
+    color:#666;
+    line-height:1.5;
+}
+
+#diceImage{
+    width:150px;
+    display:block;
+    margin:20px auto;
+    transition:.4s;
+}
+
+.drum-box{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:20px;
+}
+
+.drum{
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    font-size:22px;
+    font-weight:bold;
+}
+
+
+#bmi button{
+    background:#055762;
+}
+
+#bmi button:hover{
+    background:#11d7ba;
+}
+
+#leap button{
+    background:#061c51;
+}
+
+#leap button:hover{
+    background:#2563eb;
+}
+
+#largest button{
+    background:#074326;
+}
+
+#largest button:hover{
+    background:#1a691d;
+}
+
+#percentage button{
+    background:#8b5cf6;
+}
+
+#percentage button:hover{
+    background:#7c3aed;
+}
+
+#dice button{
+    background:#ef4444;
+}
+
+#dice button:hover{
+    background:#d54040;
+}
+
+#drum button{
+    background:#f59e0b;
+}
+
+#drum button:hover{
+    background:#d97706;
+}
+
+#theme button{
+    background:#06b6d4;
+}
+
+#theme button:hover{
+    background:#0891b2;
+}
+
+.drum:hover{
+    transform:scale(1.08);
+}
+
+.drum:active{
+    transform:scale(.92);
+}
+
+#diceImage:hover{
+    transform:rotate(15deg) scale(1.08);
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.tool{
+    animation:fade .4s ease;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#f1f1f1;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#b5b5b5;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#888;
+}
+
+body.dark{
+    background:#111827;
+    color:white;
+}
+
+body.dark .sidebar{
+    background:#1f2937;
+}
+
+body.dark .content{
+    background:#111827;
+}
+
+body.dark .tool{
+    background:#1f2937;
+}
+
+body.dark .tool h1{
+    color:white;
+}
+
+body.dark .tool p{
+    color:#d1d5db;
+}
+
+body.dark .tool input{
+    background:#374151;
+    color:white;
+    border:1px solid #4b5563;
+}
+
+body.dark .home-card{
+    background:#374151;
+    border:none;
+}
+
+body.dark .home-card h3{
+    color:white;
+}
+
+body.dark .home-card p{
+    color:#d1d5db;
+}
+
+body.dark .logo p{
+    color:#d1d5db;
+}
+
+body.dark .sidebar ul li{
+    color:white;
+}
+
+body.dark .sidebar ul li:hover{
+    background:#374151;
+}
+
+body.dark .sidebar ul li.active{
+    background:#4f46e5;
+}
+
+body.dark .tool h2{
+    color:#60a5fa;
+}
+
+@media(max-width:900px){
+
+.dashboard{
+    flex-direction:column;
+    display: flex;
+}
+
+.sidebar{
+    width:100%;
+    box-shadow:none;
+}
+
+.sidebar ul{
+    display:flex;
+    overflow-x:auto;
+    gap:10px;
+}
+
+.sidebar ul li{
+    white-space:nowrap;
+}
+
+.content{
+    padding:20px;
+}
+
+.home-cards{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:600px){
+
+.tool{
+    padding:20px;
+}
+
+.tool h1{
+    font-size:26px;
+}
+
+.tool input{
+    max-width:100%;
+}
+
+.tool button{
+    width:100%;
+}
+
+#diceImage{
+    width:120px;
+}
+
+.drum{
+    width:55px;
+    height:55px;
+    font-size:18px;
+}
+
+}
+
+
+.dice-box{
+
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    margin:30px 0;
+
+}
+
+.dice-box img{
+
+    width:140px;
+    transition:.4s;
+
+}
+
+.dice-box h3{
+
+    text-align:center;
+    margin-bottom:15px;
+
+}
+
+.drum{
+    width:1px;
+    height:120px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+}
+
+.drum img{
+    width:55px;
+    height:55px;
+    object-fit:contain;
+}
+
+.drum span{
+    font-size:18px;
+    font-weight:600;
+}

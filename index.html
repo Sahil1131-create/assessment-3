@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Utility Dashboard</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>🛠 Smart Utility Dashboard</h2>
+
+        </div>
+
+        <ul>
+
+            <li class="active" onclick="showTool('home')">🏠 Home</li>
+
+            <li onclick="showTool('bmi')">🧮 BMI Calculator</li>
+
+            <li onclick="showTool('leap')">📅 Leap Year</li>
+
+            <li onclick="showTool('largest')">🔢 Largest Number</li>
+
+            <li onclick="showTool('percentage')">📊 Percentage</li>
+
+            <li onclick="showTool('dice')">🎲 Dice Roller</li>
+
+            <li onclick="showTool('drum')">🥁 Drum Kit</li>
+
+            <li onclick="showTool('theme')">🌙 Theme</li>
+
+        </ul>
+
+    </aside>
+
+    <main class="content">
+
+        <section id="home" class="tool active-tool">
+
+            <h1>Welcome 👋</h1>
+
+            <p>Select any tool from the sidebar to start using the Smart Utility Dashboard.</p>
+
+        </section>
+
+        <section id="bmi" class="tool">
+
+            <h1>BMI Calculator</h1>
+
+            <input type="number" id="weight" placeholder="Enter Weight (kg)">
+
+            <input type="number" id="height" placeholder="Enter Height (m)">
+
+            <button onclick="calculateBMI()">Calculate BMI</button>
+
+            <h2 id="bmiResult"></h2>
+
+        </section>
+
+        <section id="leap" class="tool">
+
+            <h1>Leap Year Checker</h1>
+
+            <input type="number" id="year" placeholder="Enter Year">
+
+            <button onclick="checkLeapYear()">Check</button>
+
+            <h2 id="yearResult"></h2>
+
+        </section>
+
+        <section id="largest" class="tool">
+
+            <h1>Largest Number</h1>
+
+            <input type="number" id="num1" placeholder="First Number">
+
+            <input type="number" id="num2" placeholder="Second Number">
+
+            <button onclick="largestNumber()">Find Largest</button>
+
+            <h2 id="largestResult"></h2>
+
+ </section>
+
+        <section id="percentage" class="tool">
+
+            <h1>Percentage Calculator</h1>
+
+            <input type="number" id="m1" placeholder="Subject 1 Marks">
+            <input type="number" id="m2" placeholder="Subject 2 Marks">
+            <input type="number" id="m3" placeholder="Subject 3 Marks">
+            <input type="number" id="m4" placeholder="Subject 4 Marks">
+            <input type="number" id="m5" placeholder="Subject 5 Marks">
+
+  <button onclick="calculatePercentage()">Calculate</button>
+
+   <h2 id="percentageResult"></h2>
+
+ </section>
+
+       <section id="dice" class="tool">
+
+    <h1>Dice Battle</h1>
+
+    <div class="dice-box">
+
+        <div>
+
+            <h3>Player 1</h3>
+            <img src="images/dice1.png" id="dice1">
+
+        </div>
+
+        <div>
+
+            <h3>Player 2</h3>
+            <img src="images/dice1.png" id="dice2">
+
+        </div>
+
+    </div>
+
+    <button onclick="rollDice()">Roll Dice</button>
+
+    <h2 id="diceResult"></h2>
+
+</section>
+       
+      
+       <section id="drum" class="tool">
+
+    <h1>Drum Kit</h1>
+
+    <div class="drum-box">
+
+        <button class="drum" data-key="w">
+            <img src="images/tom1.png" alt="">
+            <span>W</span>
+        </button>
+
+        <button class="drum" data-key="a">
+            <img src="images/tom2.png" alt="">
+            <span>A</span>
+        </button>
+
+        <button class="drum" data-key="s">
+            <img src="images/tom3.png" alt="">
+            <span>S</span>
+        </button>
+
+        <button class="drum" data-key="d">
+            <img src="images/tom4.png" alt="">
+            <span>D</span>
+        </button>
+
+        <button class="drum" data-key="j">
+            <img src="images/snare.png" alt="">
+            <span>J</span>
+        </button>
+
+        <button class="drum" data-key="k">
+            <img src="images/crash.png" alt="">
+            <span>K</span>
+        </button>
+
+        <button class="drum" data-key="l">
+            <img src="images/kick.png" alt="">
+            <span>L</span>
+        </button>
+
+    </div>
+
+</section>
+
+        <section id="theme" class="tool">
+
+            <h1>Theme Changer</h1>
+
+            <p>Switch between Light & Dark Theme.</p>
+
+            <button onclick="changeTheme()">Change Theme</button>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+
+</html>
